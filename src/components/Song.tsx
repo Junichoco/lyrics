@@ -1945,6 +1945,58 @@ class Song extends Component {
         </div>
       )
     }
+    else if(title==="Rune ga Pikatto Hikattara"){
+      return(
+        <div className="song">
+          <h2 className="song-title">{title}</h2>
+          <p className="lyrics">
+            "Junbi wa iinka ne?"<br/><br/>
+
+            Dareka ga uwasa shiteiru sekai wa itsuka owaru tte<br/>
+            Uso dayo sore ja atarimaesugiru<br/><br/>
+
+            Ano toki, sora o miageta mirai o ima ni kanjita<br/>
+            Anata no kaze ni shinkuro shitanda<br/><br/>
+
+            Onnanoko de irareru ibasho, mitsukechatta yo<br/>
+            Dakara mou yarukkyanai tomerarenai<br/><br/>
+
+            "Kakugo surun yo"<br/><br/>
+
+            Pika tto run ga hikareba Wow woh wow woh<br/>
+            Watashi wa koi ni ochiru no Wow woh wow woh<br/>
+            Pariru paarira anata no sei de<br/>
+            Parira run pika muteki nanda yo<br/><br/>
+
+            Dareka ga kurushindeiru tatakau koto wa tsurai tte<br/>
+            Dame da yo sore ja mae e susumenai<br/><br/>
+
+            Sono toki, sora o yurashita anata no egaku kiseki ga<br/>
+            Watashi ni utau yuuki o kureta no<br/><br/>
+
+            Ikiru koto sore dake de maru de jikan ga nai yo<br/>
+            Dakara mou yuruganai kono omoi wa<br/>
+
+            "Run pika beam!"<br/>
+
+            Pikatto run ga hikareba Wow woh wow woh<br/>
+            Anata wa takaku toberu no Wow woh wow woh<br/>
+            Tariru taarira watashi no ai wa<br/>
+            Tarira run pika mugen nanda yo<br/><br/>
+
+            Pikatto run ga hikareba Wow woh wow woh<br/>
+            Sekai wa koi ni ochiru no Wow woh wow woh<br/>
+            Pariru paarira kaze o kanjite (huh huh)<br/>
+            Pa rira runpika hikaritsudukete (huh huh)<br/><br/>
+
+            Nani ga atte mo watashi no koi wa (huh huh)<br/>
+            Nani ga nan demo muteki nanda yo<br/><br/>
+
+            "Gorigori attack!"<br/>
+          </p>
+        </div>
+      )
+    }
     else{
       return(
         <div className="song-title">
