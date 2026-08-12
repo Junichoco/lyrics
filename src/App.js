@@ -51,6 +51,7 @@ function App() {
             <a class="button" onClick={() => changeSong("Aion no Uta")}>Aion no Uta</a>
             <a class="button" onClick={() => changeSong("Fiesta! Fiesta!")}>Fiesta! Fiesta!</a>
             <a class="button" onClick={() => changeSong("Rune ga Pikatto Hikattara")}>Rune ga Pikatto Hikattara</a>
+            <a class="button" onClick={() => changeSong("Geki! Teikoku Kagekidan")}>Geki! Teikoku Kagekidan</a>
             <a class="button" onClick={() => changeSong("monkey")}>monkey</a>
           </div>
           <div class="lyrics">

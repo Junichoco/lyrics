@@ -1997,6 +1997,38 @@ class Song extends Component {
         </div>
       )
     }
+    else if(title==="Geki! Teikoku Kagekidan"){
+      return(
+        <div className="song">
+          <h2 className="song-title">{title}</h2>
+          <p className="lyrics">
+            Hikisaita yami ga hoe furueru teito ni<br/>
+            Ai no uta takaraka ni odorideru senshi-tachi<br/>
+            Kokoro made koutetsu ni busou suru otome<br/>
+            Aku wo kechirashite seigi wo shimesu no da<br/><br/>
+
+            Hashire Kousoku no Teikoku Kageki-Dan<br/>
+            Unare Shougeki no Teikoku Kageki-Dan<br/><br/>
+
+            Watashi-tachi seigi no tame ni tatakaimasu<br/>
+            Tatoe sore ga inochi wo kakeru tatakai de atte mo<br/>
+            Watashi-tachi wa ippo mo hikimasen!<br/>
+            Sore ga Teikoku Kageki-Dan na no desu!<br/><br/>
+
+            Machi no hi ga kiehatete obieru teito ni<br/>
+            Niji no iro someagete odorideru senshi-tachi<br/>
+            Akatsuki ni gekijou wo terashidasu otome<br/>
+            Aku wo horoboshite seigi wo shimesu no da<br/><br/>
+
+            Hashire Kousoku no Teikoku Kageki-Dan<br/>
+            Unare Shougeki no Teikoku Kageki-Dan<br/><br/>
+
+            Hashire Kousoku no Teikoku Kageki-Dan<br/>
+            Unare Shougeki no Teikoku Kageki-Dan<br/>
+          </p>
+        </div>
+      )
+    }
     else{
       return(
         <div className="song-title">
