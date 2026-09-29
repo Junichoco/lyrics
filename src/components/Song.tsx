@@ -2105,6 +2105,59 @@ class Song extends Component {
         </div>
       )
     }
+    else if(title==="SPIN"){
+      return(
+        <div className="song">
+          <h2 className="song-title">{title}</h2>
+          <p className="lyrics">
+            Hae no haoto furiharai<br/>
+            Nagameru kouya buaisou<br/>
+            Chihei no saki hitomi korashite<br/>
+            Kizamu batei no ne<br/>
+            Teritsuku taiyou ni aorare joushou shiteku taion<br/>
+            Matou jouki wa kikansha<br/>
+            Kako shigami shissou, yeah<br/><br/>
+
+            Yo, mugen sainou hora tobidasu<br/>
+            Kore wa formula de eru ano kiba<br/>
+            Kyougi wa koe tsudo bigaku migaku you ni naru<br/>
+            Onore no honida<br/>
+            Ougon yobu sudooru na<br/>
+            Ugoki ga surou ni naru<br/>
+            Mada aru furontia wa uchigawa<br/>
+            I'm large<br/><br/>
+
+            Spinning, spinning<br/>
+            Itsumo to kawarinai my brain<br/>
+            Kouyou de kakimidashite<br/>
+            Oroka sa to odotte<br/>
+            Spinning, spinning<br/>
+            Itsumo to kawaranai haikei<br/>
+            Kore mo zenbu nomikonde nattoku shiteitai no sa<br/><br/>
+
+            Sora to daichi tokasu ano kagerou wo mezashite<br/>
+            Unmei sura kosenai hayasa de motte<br/>
+            Haikei loop fumikondara<br/>
+            Nukedasenai kono mainichi<br/>
+            Tasogare kuberu maki tayasanu you ni<br/><br/>
+
+            Wameku kako ga fuseida<br/>
+            Futa wo akete iku you<br/>
+            Odoru hosaki yoru ni tomoru<br/>
+            Maware mawarе hora<br/><br/>
+
+            Spinning, spinning<br/>
+            Itsumo to kawarinai my brain<br/>
+            Kouyou de kakimidashite<br/>
+            Oroka sa to odotte<br/>
+            Spinning, spinning<br/>
+            Itsumo to kawaranai haikеi<br/>
+            Kore mo zenbu nomikonde nattoku shiteitai no sa<br/><br/>
+            
+          </p>
+        </div>
+      )
+    }
     else{
       return(
         <div className="song-title">
