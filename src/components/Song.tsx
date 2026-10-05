@@ -2158,6 +2158,79 @@ class Song extends Component {
         </div>
       )
     }
+    else if(title==="Nanmonee"){
+      return(
+        <div className="song">
+          <h2 className="song-title">{title}</h2>
+          <p className="lyrics">
+            Nanmo nee nanmo nee<br/>
+            Nanmo nee yo orera<br/>
+            Owatteru owatteru<br/>
+            Warattara korosuzo<br/>
+            Nanmo nee nanmo nee<br/>
+            Nanmo nee kara orera<br/>
+            Onatteru onatteru<br/>
+            Nakinagara onatteru<br/><br/>
+
+            San! San! Zero wan!<br/>
+            San! San! Zero wan!<br/>
+            San! San! Zero wan!<br/>
+            Zero wan! Zero wan!<br/><br/>
+
+            Atsumare ponkotsu no mori<br/>
+            Chikara wo atsumete meiwaku kakeru ze<br/>
+            Arakajime iu sumen<br/>
+            Tehepero tte nameta yubi ga kusee<br/>
+            Arigatou kamisama <br/>
+            Kodoku ni shite kurete!<br/><br/>
+
+            Nanmo nee nanmo nee<br/>
+            Nanmo nee yo orera<br/>
+            Owatteru owatteru<br/>
+            Warattero wakiyaku<br/>
+            Nanmo nee nanmo nee<br/>
+            Nanmo nee kedo orera<br/>
+            Munen naka munen naka<br/>
+            Anata ga waratteru<br/><br/>
+
+            Aa<br/>
+            (Hey!)<br/>
+            (One, two, three, go)<br/>
+            (Yeah! Yeah!)<br/><br/>
+
+            Nanmo nee nanmo nee<br/>
+            Nanmo nee no ni orera<br/>
+            Yumеmiru yumemiru<br/>
+            Warattara korosuzo<br/>
+            Nanmo nee nanmo nee<br/>
+            Nanmo nee kara orera<br/>
+            Onatteru onattеru<br/>
+            Kyou mo anata de<br/>
+
+            Hanpa nee hanpa nee<br/>
+            Hanpa nee yo orera<br/><br/>
+
+            San! San! Zero wan!<br/>
+            San! San! Zero wan!<br/>
+            San! San! Zero wan!<br/>
+            Zero wan! Zero wan!<br/>
+            Itsuka kitto kanau kara<br/><br/>
+
+            Ganbare ganbare<br/>
+            Ganbare yo orera<br/>
+            Owattara owattara<br/>
+            Hai ni naru dake<br/>
+            Hoshii mono sore shika iranee kara<br/>
+            Nanmo nee<br/><br/>
+
+            San! Yon! Zero wan!<br/>
+            San! Yon! Zero wan!<br/>
+            San! Yon! Zero wan!<br/>
+            Zero wan! Zero wan, yay!<br/>
+          </p>
+        </div>
+      )
+    }
     else{
       return(
         <div className="song-title">
